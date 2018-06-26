@@ -1,3 +1,9 @@
+## 构建
+
+```
+$ docker build -t iot/centos:6-php5 -f Dockerfile .
+```
+
 ## 运行
 
 ```
