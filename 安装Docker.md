@@ -37,3 +37,32 @@ $ sudo usermod -aG docker $USER
 ```
 $ docker run hello-world
 ```
+
+## Centos
+
+### Install
+
+```
+$ curl -fsSL get.docker.com -o get-docker.sh
+$ sudo sh get-docker.sh --mirror Aliyun
+```
+
+### Start Docker
+
+```
+$ sudo systemctl enable docker
+$ sudo systemctl start docker
+```
+
+### Build Docker Group
+
+```
+$ sudo groupadd docker
+$ sudo usermod -aG docker $USER
+```
+
+### Testing
+
+```
+$ docker run hello-world
+```
