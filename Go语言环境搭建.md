@@ -8,7 +8,12 @@ $ export PATH=$PATH:/usr/local/go/bin
 ```
 
 For example, if you installed Go to your home directory you should add commands like the following to $HOME/.bashrc:
+
 ```
 export GOROOT=$HOME/go1.X
 export PATH=$PATH:$GOROOT/bin
 ```
+
+## glide
+
+https://github.com/Masterminds/glide/releases
